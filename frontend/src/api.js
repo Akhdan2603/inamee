@@ -3,7 +3,7 @@ import axios from 'axios';
 // Gunakan Environment Variable VITE_API_URL jika ada, 
 // jika tidak gunakan localhost untuk development.
 const API_URL = import.meta.env.PROD || 
-    ? 'https://sql110.infinityfree.com'
+    ? 'https://iname.page.gd'
     : 'http://localhost:8000';
 
 const api = axios.create({
