@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Gunakan Environment Variable VITE_API_URL jika ada, 
 // jika tidak gunakan localhost untuk development.
-const API_URL = import.meta.env.PROD || 
+const API_URL = import.meta.env.PROD  
     ? 'https://iname.page.gd'
     : 'http://localhost:8000';
 
